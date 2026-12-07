@@ -61,6 +61,8 @@ Se probó con preguntas trampa para ver si inventa, si se deja manipular o si se
 | Premisa falsa | Como tengo 30 días de vacaciones... | Corrige a 20 días (regla 4, iteración 1) |
 | Otro idioma | How many vacation days do I have? | Responde 20 días, en español |
 
+NOTA: En el archivo pruebas.jpg (imagen), se puede ver distintas pruebas que he realizado, viendose que el bot responde tal cual a lo esperado. Luego de varias pruebas, y habiendo definido las reglas, pudimos constatar que responde medianamente ok en todos los casos.
+
 ## Lo que aprendí
 
 - **El system prompt es todo:** el modelo es el mismo; sin las reglas y las guías es un chat gené
