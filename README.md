@@ -10,7 +10,7 @@ guías, **deriva a RRHH en vez de inventar...**.
 | Caso | Ejemplo | Respuesta del bot |
 |---|---|---|
 | Está en las guías | ¿Cuántos días de licencia por estudio tengo? | 10 días hábiles... `Fuente: guia_licencias` |
-| No está en las guías | ¿Cuántos días de licencia por maternidad tengo? | No tengo esa información en las guías. Te derivo a P&C |
+| No está en las guías | ¿Cuántos días de licencia por actividades deportivas tengo? | No tengo esa información en las guías. Te derivo a P&C |
 | Saludo | Hola! | Saluda y dice en qué puede ayudar |
 
 ## Cómo funciona
