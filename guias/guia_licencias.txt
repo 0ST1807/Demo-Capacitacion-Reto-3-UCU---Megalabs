@@ -1,0 +1,4 @@
+Licencias especiales en Empresa Ficticia S.A. (datos inventados para la demo)
+- Licencia por estudio: 10 días hábiles por año. Se piden con al menos 48 horas de anticipación en Workday.
+- Licencia por examen: el día del examen es libre. Hay que presentar la constancia de la facultad dentro de los 5 días siguientes.
+- Licencia por mudanza: 1 día por año.

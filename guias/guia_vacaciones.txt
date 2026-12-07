@@ -1,0 +1,4 @@
+Vacaciones en Empresa Ficticia S.A. (datos inventados para la demo)
+- Cada colaborador tiene 20 días de vacaciones por año.
+- Se pueden dividir, pero un tramo tiene que ser de al menos 10 días seguidos.
+- Se piden con 15 días de anticipación y las aprueba el jefe directo.

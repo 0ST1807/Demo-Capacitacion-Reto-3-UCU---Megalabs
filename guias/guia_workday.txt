@@ -1,0 +1,4 @@
+Cómo usar Workday en Empresa Ficticia S.A. (datos inventados para la demo)
+- Para pedir una licencia o vacaciones: menú Ausencias -> Solicitar ausencia.
+- Para ver tu recibo de sueldo: menú Pago -> Mis recibos.
+- Si olvidaste tu contraseña, escribí a soporte@empresa-ficticia.com.
